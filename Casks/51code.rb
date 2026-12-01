@@ -1,9 +1,9 @@
 cask "51code" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.6.1"
-  sha256 arm:   "f253b7840324601af118847f4771bc0bbd92dbc9d88c7c8306aa7d8e804438a6",
-         intel: "0ee5e02e6cf3a486d69a426dd5b7a5cdc78298c1c2b5ed7d5733625f02ad5f1f"
+  version "0.6.2"
+  sha256 arm:   "89de32cf80c3380280a333a80b94f1a1e606ea28b842123b276ba2248348b9a0",
+         intel: "5ec1254ede150168ef584119f1cc07a3fea29e23a3448f5d931246cce0bd13c3"
 
   url "https://c.ysicing.net/oss/apps/macOS/51code/51code-#{version}-#{arch}.dmg"
   name "51Code"
