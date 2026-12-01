@@ -1,6 +1,6 @@
 cask "xstats" do
-  version "1.7.1"
-  sha256 "03cb71220d1b8f7045b8fcd432201bc36c184b45528e637bcf5a68cfe156bd28"
+  version "1.7.2"
+  sha256 "64fbb36a4d5075293a1427e09ffa44ac838845ec0661d1720df5485a9f898d0b"
 
   url "https://c.ysicing.net/oss/apps/macOS/XStats/XStats-#{version}-AppleSilicon.dmg"
   name "XStats"
