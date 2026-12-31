@@ -1,6 +1,6 @@
 cask "xstats" do
-  version "1.9.0"
-  sha256 "6a7f2e971695618f270b07e07f426927f1f6a5ef13d63fd2ac1b0827492fe696"
+  version "1.10.0"
+  sha256 "e61146596ea4d0ebd1d6d208c5811c20e153985e5b08285572329653405ede1f"
 
   url "https://c.ysicing.net/oss/apps/macOS/XStats/XStats-#{version}-AppleSilicon.dmg"
   name "XStats"
@@ -19,6 +19,7 @@ cask "xstats" do
   depends_on macos: :sonoma
 
   app "XStats.app"
+  binary "#{appdir}/XStats.app/Contents/MacOS/xstats-cli", target: "xstats"
 
   uninstall quit: "work.12306.xstats.app"
 
