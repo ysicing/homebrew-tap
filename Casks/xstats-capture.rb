@@ -1,6 +1,6 @@
 cask "xstats-capture" do
-  version "0.1.14"
-  sha256 "d0ac6c7c61de21c3cb89d50a5153291bfe0be54736212c60d54febef673c1c98"
+  version "0.1.15"
+  sha256 "34fc289ea04d9783f338e3add6b91b888aed1e6348a204a62c8af9815590aa9c"
 
   url "https://c.ysicing.net/oss/apps/macOS/XStats/capture/XStats-Capture-#{version}-AppleSilicon.dmg"
   name "XStats Capture"
